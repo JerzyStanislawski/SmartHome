@@ -7,11 +7,6 @@
     tools:context=".LightsGroundActivity"
     android:id="@+id/root_lights_ground">
 
-    <android.support.v7.widget.Toolbar
-        android:id="@+id/toolbar_top"
-        android:layout_height="wrap_content"
-        android:layout_width="match_parent"
-        android:minHeight="?attr/actionBarSize"/>
     <Switch
         android:id="@+id/switchSalon"
         android:layout_width="120dp"

@@ -1,10 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
-    <SelectedDevice>Xiaomi M2007J3SG</SelectedDevice>
-    <ActiveDebugProfile>Xiaomi M2007J3SG</ActiveDebugProfile>
+    <SelectedDevice>Motorola moto g86 5G</SelectedDevice>
+    <ActiveDebugProfile>Motorola moto g86 5G (Android 15.0 - API 35)</ActiveDebugProfile>
     <DefaultDevice>pixel_5_-_api_30</DefaultDevice>
     <AndroidDesignerPreferredTheme>AppTheme</AndroidDesignerPreferredTheme>
     <AndroidDesignerPreferredDevice>pixel</AndroidDesignerPreferredDevice>
+    <SelectedPlatformGroup>PhysicalDevice</SelectedPlatformGroup>
   </PropertyGroup>
 </Project>
