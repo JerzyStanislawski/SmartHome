@@ -8,7 +8,7 @@ namespace SmartHome.Tests
         [Fact]
         public void SpeechRecognitionLogic_ShouldReturnCommand_WhenTurningOnLight()
         {
-            var sut = new SpeechRecognitionLogic();
+            var sut = new SpeechRecognitionLogic(null!);
         }
     }
 }
